@@ -3,6 +3,6 @@
 // los datos los protegen las reglas del archivo supabase.sql.
 // Nunca pongas aquí la clave "secret" ni la "service_role".
 window.CONFIG = {
-  url: 'https://TU-PROYECTO.supabase.co',
-  key: 'TU_CLAVE_PUBLISHABLE'
+  url: 'https://trjixehcccjljvschhpm.supabase.co',
+  key: 'sb_publishable_6fSsglc9yvog77nPMamzCw_2zhODD6m'
 };
